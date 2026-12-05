@@ -1,7 +1,7 @@
 # @app/web — Algolia search over Supabase, on Cloudflare Workers
 
-Vercel's [Algolia Integration Example](https://github.com/algolia/algolia-supabase-vercel-starter)
-([demo](https://algolia-supabase-vercel-starter.vercel.app)): a search page
+Vercel's [Algolia Integration Example](https://github.com/algolia/algolia-supabase-vercel-starter):
+a search page
 built on Algolia's [InstantSearch](https://www.algolia.com/doc/guides/building-search-ui/what-is-instantsearch/react/)
 — a search box, category, price and rating facets, a "hide out of stock"
 toggle, highlighted hits — over a `products` table Algolia's Supabase
